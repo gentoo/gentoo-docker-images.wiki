@@ -1,4 +1,4 @@
-## Cannot run **docker build** as a regular user
+### Cannot run **docker build** as a regular user
 While running docker build it complains about lack of permission.
 > $ docker build -t gentoo .
 

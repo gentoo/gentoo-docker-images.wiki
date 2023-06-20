@@ -6,4 +6,4 @@ While running docker build it complains about lack of permission.
 
 **Solution:**
 
-Add yourself to the `docker` group (command: `usermod -a -G docker user`).
+Add the user running the docker command to the `docker` group (command: `usermod -a -G docker <user>`).
